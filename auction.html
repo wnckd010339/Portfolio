@@ -101,25 +101,44 @@
 
     <div class="screen-section">
       <h2>주요 화면</h2>
-
+    
       <div class="screen-grid">
-        <p>경매 상품 등록 화면</p>
+    
         <div class="screen-card">
+          <p class="screen-title">경매 상품 등록 화면</p>
           <img src="./images/Auction_Register.png" alt="경매 등록 화면">
-          
+    
+          <ul class="screen-desc">
+            <li>사용자가 선택한 마감일을 기준으로 경매 종료 처리</li>
+            <li>업로드된 이미지를 byte[] 형태로 변환하여 저장</li>
+            <li>이미지 데이터를 DB에 직접 저장</li>
+          </ul>
         </div>
-
+    
         <div class="screen-card">
-          <p>경매 상품 상세 화면</p>
+          <p class="screen-title">경매 상품 상세 화면</p>
           <img src="./images/Auction_Detail.png" alt="경매 상세 화면">
-          
+    
+          <ul class="screen-desc">
+            <li>입찰 내역을 기반으로 현재 최고가 조회</li>
+            <li>MAX(BID_PRICE)를 활용하여 가장 높은 입찰가를 현재가로 표시</li>
+            <li>입찰 내역이 없을 경우 시작가를 현재가로 설정</li>
+            <li>마감 여부를 확인하여 최고 입찰자를 낙찰자로 처리</li>
+          </ul>
         </div>
-
+    
         <div class="screen-card">
-           <p>카테고리 별 상품 분류</p>
-          <img src="./images/Auction_Category.png" alt="상품 목록 화면">
-          
+          <p class="screen-title">카테고리별 상품 조회 화면</p>
+          <img src="./images/Auction_Category.png" alt="카테고리별 상품 조회 화면">
+    
+          <ul class="screen-desc">
+            <li>categoryID 기준으로 선택한 카테고리 상품 조회</li>
+            <li>선택한 카테고리에 해당하는 상품 목록만 출력</li>
+            <li>Grid 레이아웃으로 한 줄에 3개씩 상품 배치</li>
+            <li>초과 상품은 다음 줄로 자동 정렬</li>
+          </ul>
         </div>
+    
       </div>
     </div>
 

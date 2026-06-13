@@ -88,6 +88,26 @@
   }
   
   /* Screens */
+
+  .screen-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+  }
+  
+  .screen-desc {
+    margin-top: 22px;
+    padding-left: 22px;
+    color: #c7cbe0;
+    font-size: 16px;
+    line-height: 2;
+  }
+  
+  .screen-desc li {
+    margin-bottom: 6px;
+  }
+  
   .screen-section {
     margin-top: 72px;
   }
