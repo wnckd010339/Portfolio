@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">PORTFOLIO</div>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#education">EDUCATION</a>
+    <a href="#certificates">CERTIFICATES</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section id="about" class="section card fade-in">
+    <p class="section-label">01. ABOUT ME</p>
+    <h1>송주창입니다.</h1>
+    <h2>꾸준함을 바탕으로 성장하는 개발자입니다.</h2>
+    <p>
+      새로운 기술을 학습하고 문제를 해결하는 과정에서 성장하고 있습니다.
+    </p>
+
+  </section>
+
+  <section id="skills" class="section card fade-in">
+    <p class="section-label">02. SKILLS</p>
+    <h2>기술 스택</h2>
+  
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h3>Front-End</h3>
+        <div class="skill-icons">
+          <span><i class="devicon-html5-plain colored"></i>HTML</span>
+          <span><i class="devicon-css3-plain colored"></i>CSS</span>
+          <span><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+        </div>
+      </div>
+  
+      <div class="skill-card">
+        <h3>Back-End</h3>
+        <div class="skill-icons">
+          <span><i class="devicon-java-plain colored"></i>Java</span>
+          <span><i class="devicon-spring-plain colored"></i>Spring MVC</span>
+          <span><i class="devicon-spring-plain colored"></i>Spring Boot</span>
+          <span>JSP / Servlet</span>
+          <span>MyBatis</span>
+        </div>
+      </div>
+  
+      <div class="skill-card">
+        <h3>Database</h3>
+        <div class="skill-icons">
+          <span><i class="devicon-oracle-original colored"></i>Oracle</span>
+          <span><i class="devicon-sqldeveloper-plain colored"></i>SQL</span>
+        </div>
+      </div>
+  
+      <div class="skill-card">
+        <h3>Tools</h3>
+        <div class="skill-icons">
+          <span><i class="devicon-git-plain colored"></i>Git</span>
+          <span><i class="devicon-github-original"></i>GitHub</span>
+          <span><i class="devicon-intellij-plain colored"></i>IntelliJ IDEA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section card fade-in">
+    <p class="section-label">03. PROJECTS</p>
+    <h2>프로젝트</h2>
+  
+    <div class="project-list">
+  
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="./images/auction_main.png" alt="MVC2 경매장 프로젝트 이미지">
+        </div>
+  
+        <div class="project-summary">
+          <h3>MVC2 경매장 프로젝트</h3>
+          <p class="project-desc">
+            JSP / Servlet / Oracle 기반의 MVC2 경매 웹 서비스입니다.
+          </p>
+  
+          <div class="project-tags">
+            <span>JSP</span>
+            <span>Servlet</span>
+            <span>Oracle</span>
+            <span>Java</span>
+          </div>
+  
+          <p class="project-role">
+            담당 역할: 경매 등록 기능, 경매 상품 상세 조회, 페이징
+          </p>
+  
+          <div class="project-buttons">
+            <a href="./auction.html">자세히 보기</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+  
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="./images/gym-main.png" alt="Java 헬스장 관리 프로그램 이미지">
+        </div>
+  
+        <div class="project-summary">
+          <h3>Java 헬스장 관리 프로그램</h3>
+          <p class="project-desc">
+            Java 기반의 회원, 출석, 결제 관리 콘솔 프로그램입니다.
+          </p>
+  
+          <div class="project-tags">
+            <span>Java</span>
+            <span>OOP</span>
+            <span>File I/O</span>
+          </div>
+  
+          <p class="project-role">
+            담당 역할: 회원 관리, 출석 관리, 결제 관리
+          </p>
+  
+          <div class="project-buttons">
+            <a href="./gym.html">자세히 보기</a>
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+  
+    </div>
+  </section>
+
+  <section id="education" class="section card fade-in">
+    <p class="section-label">04. EDUCATION</p>
+    <h2>교육</h2>
+
+    <div class="info-box">
+      <h3>컴퓨터공학과 졸업</h3>
+      <p>2020.02 ~ 2026.02</p>
+    </div>
+
+    <div class="info-box">
+      <h3>Java Full Stack 교육 과정 수료</h3>
+      <p>2026.01.22 ~ 2026.07.29</p>
+      <p>Java, Oracle, JSP / Servlet, Spring MVC, Spring Boot 학습</p>
+    </div>
+  </section>
+
+  <section id="certificates" class="section card fade-in">
+    <p class="section-label">05. CERTIFICATES</p>
+    <h2>자격증</h2>
+
+    <div class="info-box">
+      <p>취득 후 추가 예정</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section card fade-in">
+    <p class="section-label">06. CONTACT</p>
+    <h2>연락처</h2>
+
+    <p><strong>GitHub:</strong> https://github.com/wnckd010339</p>
+    <p><strong>Email:</strong> wnckd010339@gmai.com</p>
+  </section>
+
+</main>
+
+<script src="./js/main.js"></script>
+</body>
+</html>

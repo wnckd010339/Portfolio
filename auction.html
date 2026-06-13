@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVC2 경매장 프로젝트</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/auction.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo"><a href="./index.html">PORTFOLIO</a></div>
+  <nav>
+    <a href="./index.html#about">ABOUT</a>
+    <a href="./index.html#skills">SKILLS</a>
+    <a href="./index.html#projects">PROJECTS</a>
+    <a href="./index.html#education">EDUCATION</a>
+    <a href="./index.html#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="section card detail-section">
+    <p class="section-label">PROJECT DETAIL</p>
+    <h1>MVC2 경매장 프로젝트</h1>
+    <p class="detail-subtitle">
+      JSP / Servlet / Oracle 기반의 MVC2 경매 웹 서비스
+    </p>
+
+    <div class="detail-main-img">
+      <img src="./images/auction_main.png" alt="경매장 프로젝트 대표 이미지">
+    </div>
+
+    <div class="detail-grid">
+
+      <div class="detail-box">
+        <h2>프로젝트 개요</h2>
+        <p>
+          MVC2 구조를 기반으로 사용자가 경매 상품을 등록하고,
+          상품 목록과 상세 정보를 확인할 수 있는 경매 웹 서비스입니다.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <h2>사용 기술</h2>
+        <div class="detail-tags">
+          <span>Java</span>
+          <span>JSP</span>
+          <span>Servlet</span>
+          <span>Oracle</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="detail-box">
+        <h2>주요 기능</h2>
+        <ul>
+          <li>회원 로그인</li>
+          <li>경매 상품 등록</li>
+          <li>상품 목록 조회</li>
+          <li>상품 상세 조회</li>
+          <li>입찰 기능</li>
+          <li>낙찰 결과 확인</li>
+        </ul>
+      </div>
+
+      <div class="detail-box">
+        <h2>담당 역할</h2>
+        <ul>
+          <li>경매 상품 등록 기능 구현</li>
+          <li>경매 상품 상세 조회 화면 구현</li>
+          <li>카테고리별 상품 조회</li>
+          <li>상품 목록 페이징 처리</li>
+        </ul>
+      </div>
+
+      <div class="detail-box">
+        <h2>문제 상황</h2>
+        <p>
+            팀 프로젝트 진행 중 각 기능을 연결하는 과정에서 팀원 간 진행 상황 공유와
+            역할 분담이 부족하면 전체 기능 흐름에 영향을 줄 수 있다는 점을 경험했습니다.
+            또한 경매 등록, 상세 조회 기능을 구현하며 MVC 구조와 데이터 처리 흐름을
+            명확히 이해해야 할 필요가 있었습니다.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <h2>해결 방법</h2>
+        <p>
+            팀원들과 구현 상황을 공유하며 기능 연결 방식을 조율했고,
+            담당 기능의 요청 흐름을 Controller, Service, DAO, JSP로 나누어 정리했습니다.
+            이를 통해 경매 상품 등록과 상세 조회 기능의 데이터 처리 흐름을 이해하고
+            실제 서비스 흐름을 고려해 구현할 수 있었습니다.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="screen-section">
+      <h2>주요 화면</h2>
+
+      <div class="screen-grid">
+        <p>경매 상품 등록 화면</p>
+        <div class="screen-card">
+          <img src="./images/Auction_Register.png" alt="경매 등록 화면">
+          
+        </div>
+
+        <div class="screen-card">
+          <p>경매 상품 상세 화면</p>
+          <img src="./images/Auction_Detail.png" alt="경매 상세 화면">
+          
+        </div>
+
+        <div class="screen-card">
+           <p>카테고리 별 상품 분류</p>
+          <img src="./images/Auction_Category.png" alt="상품 목록 화면">
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="detail-buttons">
+      <a href="./index.html#projects">목록으로 돌아가기</a>
+      <a href="https://github.com/shangpa/AcornAuction" target="_blank">GitHub 보기</a>
+    </div>
+
+  </section>
+</main>
+
+</body>
+</html>
