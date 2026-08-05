@@ -32,7 +32,3 @@ JSP, Servlet, Oracle 기반의 MVC2 경매 웹 서비스입니다.
 Spring Boot 기반의 헬스장 운영 관리 서비스입니다. 회원 관리, 회원권·결제, 관리자 대시보드와 역할별 접근 제어 기능을 구현 중입니다.
 
 - GitHub: <https://github.com/wnckd010339/FitFlow>
-
-## 실행 방법
-
-`index.html` 파일을 브라우저에서 열면 포트폴리오를 확인할 수 있습니다.
