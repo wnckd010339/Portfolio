@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AcornAuction · MVC2 경매장 프로젝트의 프로젝트 소개, 담당 역할, 설계와 구현 경험을 정리했습니다.">
-  <title>AcornAuction · MVC2 경매장 프로젝트 | Portfolio</title>
+  <meta name="description" content="AcornAuction · MVC2 경매 플랫폼의 프로젝트 소개, 담당 역할, 설계와 구현 경험을 정리했습니다.">
+  <title>AcornAuction · MVC2 경매 플랫폼 | Portfolio</title>
   <link rel="stylesheet" href="./css/style.css">
   <link rel="stylesheet" href="./css/auction.css">
   <link rel="stylesheet" href="./css/project-detail.css">
@@ -21,12 +21,33 @@
   </nav>
 </header>
 <main class="container"><article class="section card detail-section">
-<p class="section-label">TEAM PROJECT · MVC2</p><h1>AcornAuction</h1><p class="detail-subtitle">MVC2 경매장 프로젝트<br>상품 등록·상세 조회·카테고리 필터·페이지네이션 담당</p><div class="detail-buttons hero-buttons"><a href="https://github.com/shangpa/AcornAuction" target="_blank" rel="noopener">GitHub ↗</a></div><dl class="project-facts"><div><dt>프로젝트 형태</dt><dd>팀 프로젝트</dd></div><div><dt>구현 방식</dt><dd>Java Servlet · MVC2</dd></div><div><dt>배포 상태</dt><dd>미배포</dd></div><div class="fact-wide"><dt>담당 범위</dt><dd>경매 상품 등록·이미지 저장, 상품 상세 조회, 카테고리별 조회, 목록 페이징</dd></div></dl><figure class="hero-capture"><img src="./images/auction_main.png" alt="AcornAuction 경매장 프로젝트 대표 화면"><figcaption>프로젝트 구현 당시 화면 · 외부 서비스 배포 이력 없음</figcaption></figure>
-<nav class="detail-toc" aria-label="프로젝트 상세 목차"><a href="#overview">프로젝트 소개</a><a href="#contribution">담당 역할</a><a href="#engineering">설계·문제 해결</a><a href="#architecture">구조·배포 상태</a><a href="#screens">주요 화면</a></nav>
-<section id="overview" class="detail-block"><p class="section-label">01. SERVICE</p><h2>상품 등록부터 입찰·낙찰까지</h2><p class="block-intro">Java Servlet과 JSP를 사용하는 MVC2 경매 웹 서비스입니다. 팀 전체에서 회원 인증, 상품 등록·조회, 입찰과 낙찰 결과 확인 흐름을 구현했으며, 상품 등록과 조회 영역을 담당했습니다.</p><div class="role-grid"><section class="detail-box"><h3>회원 인증</h3><p>회원가입과 HttpSession 기반 로그인·로그아웃을 제공합니다.</p></section><section class="detail-box"><h3>상품 탐색</h3><p>진행·마감 상태 및 카테고리 필터와 페이징으로 경매 상품을 조회합니다.</p></section><section class="detail-box"><h3>경매 참여</h3><p>상품의 상세 정보, 입찰 내역과 현재가, 낙찰 결과를 연결합니다.</p></section></div></section>
-<section id="contribution" class="detail-block"><p class="section-label">02. CONTRIBUTION</p><h2>상품 등록과 조회 영역 담당</h2><div class="detail-box"><ul><li>카테고리·시작가·마감일을 입력하는 경매 상품 등록 기능</li><li>업로드 이미지를 byte[] 형태로 변환해 DB에 저장</li><li>상품 상세 정보와 입찰 내역을 기반으로 현재가 표시</li><li>categoryID 기준의 카테고리별 상품 목록 조회</li><li>상품 목록 페이징 처리와 화면 연결</li></ul></div></section>
-<section id="engineering" class="detail-block"><p class="section-label">03. ENGINEERING</p><h2>데이터 처리와 팀 기능 연결</h2><div class="case-list"><article class="detail-box case-study"><p class="case-number">CASE 01 · QUERY</p><h3>입찰 여부에 따라 달라지는 현재가 표시</h3><dl class="case-steps"><div><dt>문제</dt><dd>입찰 내역이 있는 상품과 아직 입찰이 없는 상품은 현재가를 결정하는 기준이 다릅니다.</dd></div><div><dt>구현</dt><dd>입찰 내역이 있으면 MAX(BID_PRICE)로 최고 입찰가를 조회하고, 입찰이 없으면 시작가를 현재가로 표시했습니다.</dd></div><div><dt>담당 범위</dt><dd>상품 상세 조회에서 입찰 데이터와 상품 정보를 연결해, 입찰 유무에 관계없이 현재가를 확인할 수 있도록 구성했습니다.</dd></div></dl></article><article class="detail-box case-study"><p class="case-number">CASE 02 · MVC & COLLABORATION</p><h3>상품 등록과 상세 조회의 요청 흐름 정리</h3><dl class="case-steps"><div><dt>문제</dt><dd>팀 기능을 연결하는 과정에서 역할 분담과 진행 상황 공유가 필요했고, 등록·상세 조회의 데이터 처리 흐름을 명확하게 이해해야 했습니다.</dd></div><div><dt>해결</dt><dd>Controller·Service·DAO·JSP의 책임을 구분하고, 팀원들과 구현 상황 및 기능 연결 방식을 조율했습니다. 상품 이미지 저장과 카테고리 조회도 담당 흐름에 맞게 구성했습니다.</dd></div><div><dt>배운 점</dt><dd>화면 단위 구현뿐 아니라 요청·업무 처리·DB 접근·응답 화면의 연결과 팀원 간 인터페이스 합의가 중요하다는 점을 경험했습니다.</dd></div></dl></article></div></section>
-<section id="architecture" class="detail-block"><p class="section-label">04. ARCHITECTURE</p><h2>MVC2 구조 · 미배포 프로젝트</h2><div class="detail-grid"><section class="detail-box"><h3>요청 처리 구조</h3><ol class="architecture-flow" aria-label="백엔드 요청 처리 순서"><li>Servlet<br><small>Controller</small></li><li>Service</li><li>DAO<br><small>SQL</small></li><li>Oracle DB</li></ol><p>Servlet이 요청을 받고 Service와 DAO를 통해 데이터를 처리한 뒤 JSP에서 화면을 표시합니다. README 기준 핵심 테이블은 MEMBER, CATEGORY, AUCTION, BID입니다.</p><div class="detail-tags"><span>Java</span><span>Servlet</span><span>JSP · JSTL</span><span>Oracle</span><span>Tomcat 9</span><span>Git</span></div></section><section class="detail-box"><h3>개발 환경과 결과 확인</h3><p>Eclipse·Tomcat·Oracle 기반으로 구성한 프로젝트이며, 외부 서비스로 배포한 이력은 없습니다. GitHub 소스와 구현 당시 화면을 통해 담당 기능을 확인할 수 있습니다.</p></section></div></section>
+<p class="section-label">TEAM PROJECT · MVC2</p><h1>AcornAuction</h1><p class="detail-subtitle">MVC2 경매 플랫폼<br>상품 등록·상세 조회·카테고리 필터·페이지네이션 담당</p><div class="detail-buttons hero-buttons"><a href="https://github.com/shangpa/AcornAuction" target="_blank" rel="noopener">GitHub ↗</a></div><dl class="project-facts"><div><dt>프로젝트 형태</dt><dd>팀 프로젝트</dd></div><div><dt>주요 기술</dt><dd>Servlet · JDBC · Oracle</dd></div><div><dt>배포 상태</dt><dd>미배포</dd></div><div class="fact-wide"><dt>담당 구현</dt><dd>경매 상품 등록·이미지 저장, 상품 상세 조회, 카테고리별 조회, 목록 페이징</dd></div></dl><figure class="hero-capture"><img src="./images/auction_main.png" alt="AcornAuction 경매장 프로젝트 대표 화면"><figcaption>프로젝트 구현 당시 화면 · 외부 서비스 배포 이력 없음</figcaption></figure>
+<nav class="detail-toc" aria-label="프로젝트 상세 목차"><a href="#overview">프로젝트 소개</a><a href="#contribution">담당 구현</a><a href="#engineering">설계·문제 해결</a><a href="#architecture">기술·배포</a><a href="#screens">주요 화면</a></nav>
+<section id="overview" class="detail-block"><p class="section-label">01. SERVICE</p><h2>상품 등록부터 입찰·낙찰까지</h2><p class="block-intro">Java Servlet과 JSP를 사용하는 MVC2 경매 웹 서비스입니다. 팀 전체에서 회원 인증, 상품 등록·조회, 입찰과 낙찰 결과 확인 흐름을 구현했으며, 상품 등록과 조회 영역을 담당했습니다.</p><div class="role-grid"><section class="detail-box"><h3>회원 인증</h3><p>회원가입과 HttpSession 기반 로그인·로그아웃을 제공합니다.</p></section><section class="detail-box"><h3>상품 탐색</h3><p>진행·마감 상태 및 카테고리 필터와 페이징으로 경매 상품을 조회합니다.</p></section><section class="detail-box"><h3>경매 참여·관리</h3><p>입찰·낙찰 결과 확인, 마이페이지의 등록·입찰 상품 조회, 관리자 경매 현황·삭제 기능을 제공합니다. 팀 전체 구현 범위입니다.</p></section></div></section>
+<section id="contribution" class="detail-block">
+  <p class="section-label">02. CONTRIBUTION</p><h2>담당 구현</h2>
+  <p class="block-intro">팀 서비스 중 경매 상품 등록·이미지 처리와 목록·상세·카테고리 조회, 페이지네이션을 담당했습니다.</p>
+  <div class="detail-grid">
+    <section class="detail-box"><h3>상품 등록과 상세 화면 연결</h3><p>로그인 세션에서 판매자 ID를 가져와 카테고리·시작가·마감일을 저장합니다. Oracle 시퀀스로 생성한 상품 ID를 같은 연결에서 조회하고, 등록 성공 시 해당 상세 화면으로 이동합니다.</p></section>
+    <section class="detail-box"><h3>이미지 업로드·저장·조회</h3><p>Multipart 파일을 byte[]로 변환해 DB에 저장합니다. 이미지 조회 Servlet은 저장된 바이트와 파일명 기반 콘텐츠 타입을 응답해 목록·상세 화면에 이미지를 표시합니다.</p></section>
+    <section class="detail-box"><h3>조건별 목록 조회와 페이지네이션</h3><p>진행 중·마감 및 카테고리 조건을 SQL에 적용하고, 최신순 정렬 후 ROWNUM으로 페이지 범위를 조회합니다. 동일한 조건의 전체 건수로 페이지 수를 계산합니다.</p></section>
+    <section class="detail-box"><h3>상세 정보와 현재가 조회</h3><p>상품과 카테고리를 조인하고 입찰 건수를 함께 조회합니다. MAX(BID_PRICE)로 최고 입찰가를 구하며, 입찰이 없으면 NVL로 시작가를 표시합니다.</p></section>
+  </div>
+</section>
+<section id="engineering" class="detail-block">
+  <p class="section-label">03. ENGINEERING</p><h2>설계·문제 해결</h2>
+  <div class="case-list">
+    <article class="detail-box case-study"><p class="case-number">CASE 01 · PAGINATION</p><h3>페이징 링크가 푸터 클릭에 영향을 주던 문제</h3>
+      <dl class="case-steps"><div><dt>문제·원인</dt><dd>이전·다음 페이지 링크의 닫는 &lt;/a&gt; 태그가 누락되어, 의도한 범위 밖의 푸터 클릭에 영향을 주었습니다.</dd></div><div><dt>해결</dt><dd>main.jsp의 이전·다음 링크에 닫는 태그를 추가해 링크 영역을 명확히 구분했습니다.</dd></div><div><dt>개선 내용</dt><dd>페이징 조건뿐 아니라 조건부로 출력되는 HTML 태그의 시작과 끝을 함께 점검했습니다.</dd></div></dl>
+      <a href="https://github.com/shangpa/AcornAuction/commit/2af7e0d" target="_blank" rel="noopener">수정 커밋 보기 ↗</a>
+    </article>
+    <article class="detail-box case-study"><p class="case-number">CASE 02 · QUERY &amp; INTERFACE</p><h3>조회 기준과 계층 간 반환 타입 정리</h3>
+      <dl class="case-steps"><div><dt>설계 기준</dt><dd>필터가 적용된 목록과 전체 건수의 기준이 같아야 페이지 수를 일관되게 계산할 수 있습니다.</dd></div><div><dt>구현</dt><dd>목록 조회와 건수 조회에 동일한 진행 상태·카테고리 조건을 적용했습니다. 입찰이 없는 상품도 현재가를 표시하도록 MAX와 NVL을 사용했습니다.</dd></div><div><dt>개선</dt><dd>DAO와 Service의 컬렉션 반환 타입을 ArrayList에서 List로 변경해 호출부가 구체적인 컬렉션 구현 타입에 의존하지 않도록 정리했습니다.</dd></div></dl>
+      <a href="https://github.com/shangpa/AcornAuction/commit/a23a806" target="_blank" rel="noopener">반환 타입 개선 커밋 보기 ↗</a>
+    </article>
+  </div>
+</section>
+<section id="architecture" class="detail-block"><p class="section-label">04. ARCHITECTURE</p><h2>MVC2 구조 · 미배포 프로젝트</h2><div class="detail-grid"><section class="detail-box"><h3>요청 처리 구조</h3><ol class="architecture-flow" aria-label="백엔드 요청 처리 순서"><li>Servlet<br><small>Controller</small></li><li>Service</li><li>DAO<br><small>SQL</small></li><li>Oracle DB</li></ol><p>Servlet이 요청을 받고 Service와 DAO를 통해 데이터를 처리한 뒤 JSP에서 화면을 표시합니다. 핵심 테이블은 AA_MEMBER, AA_CATEGORY, AA_AUCTION, AA_BID입니다. 이미지 조회는 별도 Servlet에서 DB 데이터를 직접 읽어 바이너리로 응답합니다.</p><div class="detail-tags"><span>Java</span><span>Servlet</span><span>JSP · JSTL</span><span>JDBC</span><span>Oracle</span><span>Tomcat 9</span><span>Git</span></div></section><section class="detail-box"><h3>개발 환경과 결과 확인</h3><p>Eclipse·Tomcat·Oracle 기반으로 구성한 프로젝트이며, 외부 서비스로 배포한 이력은 없습니다. GitHub 소스와 구현 당시 화면을 통해 담당 기능을 확인할 수 있습니다.</p></section></div></section>
 <div id="screens" class="detail-block">
       <p class="section-label">05. SCREENS</p><h2>주요 화면</h2><p class="block-intro">프로젝트 구현 당시 촬영한 화면입니다. 이미지를 선택하면 원본 크기로 볼 수 있습니다.</p>
 
@@ -37,7 +58,7 @@
           <a class="capture-link" href="./images/Auction_Register.png" target="_blank" rel="noopener" aria-label="경매 등록 화면 원본 보기"><img src="./images/Auction_Register.png" alt="경매 등록 화면" loading="lazy"></a>
 
           <ul class="screen-desc">
-            <li>사용자가 선택한 마감일을 기준으로 경매 종료 처리</li>
+            <li>카테고리·시작가·마감일을 입력해 상품 등록</li>
             <li>업로드된 이미지를 byte[] 형태로 변환하여 저장</li>
             <li>이미지 데이터를 DB에 직접 저장</li>
           </ul>
@@ -51,7 +72,7 @@
             <li>입찰 내역을 기반으로 현재 최고가 조회</li>
             <li>MAX(BID_PRICE)를 활용하여 가장 높은 입찰가를 현재가로 표시</li>
             <li>입찰 내역이 없을 경우 시작가를 현재가로 설정</li>
-            <li>마감 여부를 확인하여 최고 입찰자를 낙찰자로 처리</li>
+            <li>상세 조회 시 마감 여부에 따라 최고 입찰자의 낙찰 결과 표시</li>
           </ul>
         </div>
 
