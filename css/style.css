@@ -221,7 +221,20 @@ p {
 
 .project-buttons {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
+}
+
+.project-featured { border-color: rgba(124, 92, 255, 0.45); }
+.project-featured .project-thumb { height: auto; aspect-ratio: 1051 / 886; }
+.project-featured .project-thumb img { display: block; object-fit: contain; }
+.project-kicker { margin-bottom: 12px; color: #cfc7ff; font-size: 14px; }
+.project-note { margin-top: 14px; color: #b8bdd6; font-size: 14px; }
+.project-summary { min-width: 0; }
+.project-tags span { font-size: 14px; }
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .project-card { grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1fr); gap: 24px; }
 }
 
 .project-buttons a {

@@ -31,26 +31,48 @@
       <p class="section-label">02. SKILLS</p><h2>기술 스택</h2>
       <div class="skill-grid">
         <div class="skill-card"><h3>Front-End</h3><div class="skill-icons"><span><i class="devicon-html5-plain colored"></i>HTML</span><span><i class="devicon-css3-plain colored"></i>CSS</span><span><i class="devicon-javascript-plain colored"></i>JavaScript</span></div></div>
-        <div class="skill-card"><h3>Back-End</h3><div class="skill-icons"><span><i class="devicon-java-plain colored"></i>Java</span><span><i class="devicon-spring-plain colored"></i>Spring MVC</span><span><i class="devicon-spring-plain colored"></i>Spring Boot</span><span>JSP / Servlet</span><span>MyBatis</span></div></div>
-        <div class="skill-card"><h3>Database</h3><div class="skill-icons"><span><i class="devicon-oracle-original colored"></i>Oracle</span><span><i class="devicon-sqldeveloper-plain colored"></i>SQL</span></div></div>
+        <div class="skill-card"><h3>Back-End</h3><div class="skill-icons"><span><i class="devicon-java-plain colored"></i>Java</span><span><i class="devicon-spring-plain colored"></i>Spring MVC</span><span><i class="devicon-spring-plain colored"></i>Spring Boot</span><span>Spring Security</span><span>MyBatis</span><span>JSP / Servlet</span></div></div>
+        <div class="skill-card"><h3>Database</h3><div class="skill-icons"><span>MySQL</span><span><i class="devicon-oracle-original colored"></i>Oracle</span><span><i class="devicon-sqldeveloper-plain colored"></i>SQL</span><span>Flyway</span></div></div>
         <div class="skill-card"><h3>Tools</h3><div class="skill-icons"><span><i class="devicon-git-plain colored"></i>Git</span><span><i class="devicon-github-original"></i>GitHub</span><span><i class="devicon-intellij-plain colored"></i>IntelliJ IDEA</span></div></div>
+        <div class="skill-card"><h3>Deployment</h3><div class="skill-icons"><span>Docker</span><span>AWS EC2</span><span>Amazon RDS</span><span>Nginx</span></div></div>
       </div>
     </section>
 
     <section id="projects" class="section card fade-in">
       <p class="section-label">03. PROJECTS</p><h2>프로젝트</h2>
       <div class="project-list">
+        <article class="project-card project-featured">
+          <div class="project-thumb"><img src="./images/gymrovia-admin-dashboard.jpg" alt="Gymrovia 관리자 대시보드의 운영 지표와 출석 현황" width="1051" height="886" loading="lazy"></div>
+          <div class="project-summary">
+            <p class="project-kicker">개인 프로젝트 · 2026.09.03 최초 배포</p>
+            <h3>Gymrovia 헬스장 통합 운영 관리 시스템</h3>
+            <p class="project-desc">관리자·트레이너·회원의 회원권, 결제·환불, 출석·예약 및 운동 관리를 연결한 Spring Boot 기반 웹 서비스입니다.</p>
+            <div class="project-tags"><span>Spring Boot</span><span>MyBatis</span><span>MySQL</span><span>Spring Security</span><span>Docker</span><span>AWS</span></div>
+            <p class="project-role">기획·DB 설계부터 구현·테스트·AWS 배포까지 담당<br>핵심 기능 개발: 2026.07.29 ~ 2026.09.02</p>
+            <div class="project-buttons"><a href="./gymrovia.html">자세히 보기</a><a href="https://gymrovia.com" target="_blank" rel="noopener">서비스 보기</a><a href="https://github.com/wnckd010339/Gymrovia" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
+        </article>
         <article class="project-card">
           <div class="project-thumb"><img src="./images/E-Learning_main.png" alt="Spring Boot E-Learning 프로젝트"></div>
-          <div class="project-summary"><h3>E-Learning 온라인 학습 플랫폼</h3><p class="project-desc">학습 콘텐츠와 회원, 운영 현황을 관리할 수 있도록 구현한 Spring Boot 기반 관리자 서비스입니다.</p><div class="project-tags"><span>Spring Boot</span><span>MyBatis</span><span>Thymeleaf</span><span>MySQL</span><span>JavaScript</span></div><p class="project-role">담당 역할: 관리자 학습 콘텐츠 관리, 회원 관리, 운영 통계 화면 구현</p><div class="project-buttons"><a href="./elearning.html">자세히 보기</a><a href="https://github.com/hyunkyumlee/Acorn-E-Learning" target="_blank" rel="noopener">GitHub</a></div></div>
+          <div class="project-summary">
+            <p class="project-kicker">팀 프로젝트 · 배포 경험 있음 · 현재 운영 종료</p>
+            <h3>E-Learning 온라인 학습 플랫폼 · Knowva</h3>
+            <p class="project-desc">학습 로드맵·코딩 테스트·AI 분석·커뮤니티를 연결한 코딩 학습 플랫폼입니다. 팀 프로젝트에서 관리자·운영 기능을 담당했습니다.</p>
+            <div class="project-tags"><span>Spring Boot</span><span>MyBatis</span><span>MySQL</span><span>Thymeleaf</span><span>JavaScript</span></div>
+            <p class="project-role">담당 역할: 학습 콘텐츠 CRUD, 회원 관리, 관리자 대시보드·운영 통계 및 권한별 접근 제어</p>
+            <div class="project-buttons"><a href="./elearning.html">자세히 보기</a><a href="https://github.com/hyunkyumlee/Acorn-E-Learning" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
         </article>
         <article class="project-card">
           <div class="project-thumb"><img src="./images/auction_main.png" alt="MVC2 경매 프로젝트"></div>
-          <div class="project-summary"><h3>MVC2 경매 프로젝트</h3><p class="project-desc">JSP / Servlet / Oracle 기반의 MVC2 경매 웹 서비스입니다.</p><div class="project-tags"><span>JSP</span><span>Servlet</span><span>Oracle</span><span>Java</span></div><p class="project-role">담당 역할: 경매 등록 기능, 상품 상세 조회, 페이지네이션</p><div class="project-buttons"><a href="./auction.html">자세히 보기</a><a href="https://github.com/shangpa/AcornAuction" target="_blank" rel="noopener">GitHub</a></div></div>
-        </article>
-        <article class="project-card">
-          <div class="project-thumb"><img src="./images/FitFlow_Login.png" alt="FitFlow 관리자 대시보드 화면"></div>
-          <div class="project-summary"><h3>FitFlow 헬스장 운영 관리 시스템</h3><p class="project-desc">회원, 회원권·결제와 역할별 운영 기능을 통합 관리하는 Spring Boot 기반 헬스장 운영 관리 서비스입니다.</p><div class="project-tags"><span>Spring Boot</span><span>MyBatis</span><span>Thymeleaf</span><span>JavaScript</span><span>HTML/CSS</span></div><p class="project-role">구현 범위: 회원 관리, 회원권·결제, 관리자 대시보드 및 역할별 접근 제어</p><div class="project-buttons"><a href="./fitflow.html">자세히 보기</a><a href="https://github.com/wnckd010339/FitFlow" target="_blank" rel="noopener">GitHub</a></div></div>
+          <div class="project-summary">
+            <p class="project-kicker">팀 프로젝트 · 미배포</p>
+            <h3>MVC2 경매장 프로젝트</h3>
+            <p class="project-desc">상품 등록부터 목록·상세 조회, 입찰과 낙찰 결과 확인까지 연결한 JSP / Servlet 기반 경매 웹 서비스입니다.</p>
+            <div class="project-tags"><span>Java</span><span>JSP</span><span>Servlet</span><span>Oracle</span><span>MVC2</span></div>
+            <p class="project-role">담당 역할: 경매 상품 등록·이미지 저장, 상세 조회, 카테고리별 상품 조회 및 페이지네이션</p>
+            <div class="project-buttons"><a href="./auction.html">자세히 보기</a><a href="https://github.com/shangpa/AcornAuction" target="_blank" rel="noopener">GitHub</a></div>
+          </div>
         </article>
       </div>
     </section>
